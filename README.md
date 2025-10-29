@@ -1,4 +1,4 @@
-# memoryallocator
+# MemoryAllocator
 some sort of understanding when it comes to memory management and how it used when creating your own Application such as an engine
 <img width="886" height="426" alt="image" src="https://github.com/user-attachments/assets/138978e5-3270-4a01-8872-746cc1600aab" />
 This flowchart shows the main components and processes of the memory allocator:
